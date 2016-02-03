@@ -22,7 +22,9 @@ There are many ways to use metadata. Our current goal is to increase the use of 
 #### Additional resources
 * Metadata FAQ (coming soon)
 * Open Data FAQ (coming soon)
+
 ***
+
 # List of standard metadata elements
 
 ## To describe an open dataset:
