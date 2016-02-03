@@ -1,0 +1,1 @@
+placeholder page that explains how to collaborate on writing documents for this site
